@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.2-ea"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.TurmaController"
+      spacing="20"
+      style="-fx-padding: 15; -fx-background-color: #f8f9fa;">
+
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <Label text="Cadastro de Turmas"
+               style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+        <Button text="Voltar" onAction="#voltarParaPrincipal"
+                style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <VBox spacing="15" style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);">
+        <Label text="Dados da Turma" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #f39c12;"/>
+
+        <GridPane hgap="15" vgap="15">
+            <columnConstraints>
+                <ColumnConstraints prefWidth="150"/>
+                <ColumnConstraints prefWidth="300"/>
+                <ColumnConstraints prefWidth="150"/>
+                <ColumnConstraints prefWidth="300"/>
+            </columnConstraints>
+
+            <Label text="Semestre:" GridPane.rowIndex="0" GridPane.columnIndex="0"
+                   style="-fx-font-weight: bold;"/>
+            <TextField fx:id="txtSemestre" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                       promptText="Ex: 2024.1 ou 2024/1"/>
+
+            <Label text="Horário:" GridPane.rowIndex="0" GridPane.columnIndex="2"
+                   style="-fx-font-weight: bold;"/>
+            <TextField fx:id="txtHorario" GridPane.rowIndex="0" GridPane.columnIndex="3"
+                       promptText="Ex: Segunda 14:00-16:00"/>
+
+            <Label text="Disciplina:" GridPane.rowIndex="1" GridPane.columnIndex="0"
+                   style="-fx-font-weight: bold;"/>
+            <ComboBox fx:id="comboDisciplina" GridPane.rowIndex="1" GridPane.columnIndex="1"
+                      promptText="Selecione a disciplina"/>
+
+            <Label text="Professor:" GridPane.rowIndex="1" GridPane.columnIndex="2"
+                   style="-fx-font-weight: bold;"/>
+            <ComboBox fx:id="comboProfessor" GridPane.rowIndex="1" GridPane.columnIndex="3"
+                      promptText="Selecione o professor"/>
+
+            <VBox fx:id="containerInfo" spacing="5" visible="false" managed="false"
+                  GridPane.rowIndex="2" GridPane.columnIndex="1" GridPane.columnSpan="3">
+                <Label fx:id="lblInfo" style="-fx-text-fill: #e67e22; -fx-font-weight: bold;"/>
+            </VBox>
+
+            <HBox spacing="10" GridPane.rowIndex="3" GridPane.columnIndex="1" GridPane.columnSpan="3">
+                <Button text="Novo" onAction="#novaTurma"
+                        style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-pref-width: 80;"/>
+                <Button text="Salvar" onAction="#salvarTurma"
+                        style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-pref-width: 80;"/>
+                <Button text="Cancelar" onAction="#cancelar"
+                        style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-pref-width: 80;"/>
+                <Button text="Verificar Conflito" onAction="#verificarConflito"
+                        style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            </HBox>
+        </GridPane>
+
+        <VBox fx:id="containerErros" spacing="5" visible="false" managed="false"/>
+    </VBox>
+
+    <VBox spacing="10" VBox.vgrow="ALWAYS">
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Turmas Cadastradas" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+            <Button text="Atualizar Lista" onAction="#atualizarTabela"
+                    style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        </HBox>
+
+        <!-- TABELA COM CONFIGURAÇÕES BÁSICAS -->
+        <TableView fx:id="tabelaTurmas" VBox.vgrow="ALWAYS"
+                   style="-fx-background-color: white; -fx-border-color: #bdc3c7; -fx-border-radius: 5;"
+                   prefHeight="400">
+            <placeholder>
+                <Label text="Nenhuma turma cadastrada. Clique em 'Nova' para adicionar uma turma."
+                       style="-fx-text-fill: #7f8c8d; -fx-font-style: italic;"/>
+            </placeholder>
+        </TableView>
+    </VBox>
+</VBox>

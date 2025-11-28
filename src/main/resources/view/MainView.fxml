@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.2-ea"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.MainController"
+      spacing="10"
+      style="-fx-padding: 15; -fx-background-color: #f4f4f4;">
+
+    <MenuBar>
+        <Menu text="Cadastros">
+            <MenuItem text="Cursos" onAction="#abrirCadastroCursos"/>
+            <MenuItem text="Professores" onAction="#abrirCadastroProfessores"/>
+            <MenuItem text="Disciplinas" onAction="#abrirCadastroDisciplinas"/>
+            <MenuItem text="Turmas" onAction="#abrirCadastroTurmas"/>
+            <SeparatorMenuItem/>
+            <MenuItem text="Sair" onAction="#sair"/>
+        </Menu>
+        <Menu text="Relatórios">
+            <MenuItem text="Listar Todos os Cursos" onAction="#listarTodosCursos"/>
+            <MenuItem text="Listar Todas as Disciplinas" onAction="#listarTodasDisciplinas"/>
+            <MenuItem text="Listar Todas as Turmas" onAction="#listarTodasTurmas"/>
+        </Menu>
+        <!-- NOVO MENU ADICIONADO AQUI -->
+        <Menu text="Utilitários">
+            <MenuItem text="🗑️ Limpar Todos os Dados" onAction="#limparTodosDados"/>
+        </Menu>
+        <Menu text="Ajuda">
+            <MenuItem text="Sobre" onAction="#mostrarSobre"/>
+        </Menu>
+    </MenuBar>
+
+    <!-- Cabeçalho -->
+    <HBox spacing="20" alignment="CENTER_LEFT" style="-fx-padding: 10 0 20 0;">
+        <Label text="Sistema de Gerenciamento Acadêmico"
+               style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+    </HBox>
+
+    <!-- Área de Conteúdo -->
+    <StackPane fx:id="contentPane" VBox.vgrow="ALWAYS">
+        <VBox alignment="CENTER" spacing="20">
+            <Label text="Bem-vindo ao Sistema Acadêmico"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+
+            <Label text="Selecione uma opção no menu acima para começar"
+                   style="-fx-font-size: 16px; -fx-text-fill: #7f8c8d;"/>
+
+            <!-- Cards de Estatísticas -->
+            <HBox spacing="20" alignment="CENTER">
+                <!-- Card Cursos -->
+                <VBox style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);"
+                      alignment="CENTER" spacing="10" prefWidth="200">
+                    <Label text="Cursos" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #3498db;"/>
+                    <Label fx:id="lblTotalCursos" text="0" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                    <Label text="Cadastrados" style="-fx-text-fill: #7f8c8d;"/>
+                </VBox>
+
+                <!-- Card Professores -->
+                <VBox style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);"
+                      alignment="CENTER" spacing="10" prefWidth="200">
+                    <Label text="Professores" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #e74c3c;"/>
+                    <Label fx:id="lblTotalProfessores" text="0" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                    <Label text="Cadastrados" style="-fx-text-fill: #7f8c8d;"/>
+                </VBox>
+
+                <!-- Card Disciplinas -->
+                <VBox style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);"
+                      alignment="CENTER" spacing="10" prefWidth="200">
+                    <Label text="Disciplinas" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2ecc71;"/>
+                    <Label fx:id="lblTotalDisciplinas" text="0" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                    <Label text="Cadastradas" style="-fx-text-fill: #7f8c8d;"/>
+                </VBox>
+
+                <!-- Card Turmas -->
+                <VBox style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);"
+                      alignment="CENTER" spacing="10" prefWidth="200">
+                    <Label text="Turmas" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #f39c12;"/>
+                    <Label fx:id="lblTotalTurmas" text="0" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                    <Label text="Ativas" style="-fx-text-fill: #7f8c8d;"/>
+                </VBox>
+            </HBox>
+
+            <!-- Acesso Rápido -->
+            <VBox spacing="15" alignment="CENTER" style="-fx-padding: 30 0 0 0;">
+                <Label text="Acesso Rápido" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                <HBox spacing="15" alignment="CENTER">
+                    <Button text="Cadastrar Curso" onAction="#abrirCadastroCursos"
+                            style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 20;"/>
+                    <Button text="Cadastrar Professor" onAction="#abrirCadastroProfessores"
+                            style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 20;"/>
+                    <Button text="Cadastrar Disciplina" onAction="#abrirCadastroDisciplinas"
+                            style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 20;"/>
+                    <Button text="Cadastrar Turma" onAction="#abrirCadastroTurmas"
+                            style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 20;"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </StackPane>
+
+    <!-- Rodapé -->
+    <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10 0 0 0; -fx-border-color: #bdc3c7; -fx-border-width: 1 0 0 0;">
+        <Label text="Centro Universitário Alfredo Nasser - Engenharia de Software e Segurança da Informação"
+               style="-fx-text-fill: #7f8c8d; -fx-font-size: 12px;"/>
+    </HBox>
+</VBox>
