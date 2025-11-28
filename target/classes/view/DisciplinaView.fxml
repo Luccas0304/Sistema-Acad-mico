@@ -67,7 +67,7 @@
         <!-- TABELA COMPLETAMENTE VAZIA - SERÁ CONFIGURADA NO CONTROLLER -->
         <TableView fx:id="tabelaDisciplinas" VBox.vgrow="ALWAYS">
             <columns>
-                <!-- COLUNAS SERÃO ADICIONADAS PROGRAMATICAMENTE -->
+                <!-- COLUNAS SERÃO ADICIONADAS PROGRAMATICAMENTE. -->
             </columns>
         </TableView>
     </VBox>

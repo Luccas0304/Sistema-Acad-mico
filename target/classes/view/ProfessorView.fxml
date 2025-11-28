@@ -63,7 +63,7 @@
                     style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;"/>
         </HBox>
 
-        <!-- TABELA COMPLETAMENTE VAZIA - SERÁ CONFIGURADA NO CONTROLLER -->
+        <!-- TABELA COMPLETAMENTE VAZIA - SERÁ CONFIGURADA NO CONTROLLER. -->
         <TableView fx:id="tabelaProfessores" VBox.vgrow="ALWAYS">
             <columns>
                 <!-- COLUNAS SERÃO ADICIONADAS PROGRAMATICAMENTE -->

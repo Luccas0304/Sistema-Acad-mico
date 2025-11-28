@@ -51,7 +51,7 @@
     -fx-border-color: #3498db;
 }
 
-/* Estilos para labels de erro */
+/* Estilos para labels de erro *./
 .label-error {
     -fx-text-fill: #e74c3c;
     -fx-font-weight: bold;

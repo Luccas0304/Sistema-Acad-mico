@@ -24,7 +24,7 @@
             <MenuItem text="Listar Todas as Disciplinas" onAction="#listarTodasDisciplinas"/>
             <MenuItem text="Listar Todas as Turmas" onAction="#listarTodasTurmas"/>
         </Menu>
-        <!-- NOVO MENU ADICIONADO AQUI -->
+        <!-- NOVO MENU ADICIONADO AQUI. -->
         <Menu text="Utilitários">
             <MenuItem text="🗑️ Limpar Todos os Dados" onAction="#limparTodosDados"/>
         </Menu>

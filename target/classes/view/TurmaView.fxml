@@ -75,7 +75,7 @@
                     style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;"/>
         </HBox>
 
-        <!-- TABELA COM CONFIGURAÇÕES BÁSICAS -->
+        <!-- TABELA COM CONFIGURAÇÕES BÁSICAS. -->
         <TableView fx:id="tabelaTurmas" VBox.vgrow="ALWAYS"
                    style="-fx-background-color: white; -fx-border-color: #bdc3c7; -fx-border-radius: 5;"
                    prefHeight="400">
