@@ -64,7 +64,7 @@ public class Professor {
 
     public void limparDisciplinas() {
         if (disciplinas != null) {
-            // Remove este professor de todas as disciplinas
+            // Remove este professor de todas as disciplinas.
             for (Disciplina disciplina : new ArrayList<>(disciplinas)) {
                 disciplina.getProfessores().remove(this);
             }

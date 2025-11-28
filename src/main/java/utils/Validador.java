@@ -48,3 +48,4 @@ public class Validador {
         return texto != null && !texto.trim().isEmpty();
     }
 }
+//.

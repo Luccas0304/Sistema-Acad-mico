@@ -257,7 +257,7 @@ public class DisciplinaController implements Initializable {
     private void excluirDisciplina(Disciplina disciplina) {
         if (disciplina != null) {
             try {
-                // Verifica se há turmas associadas - USA O DAO PARA EVITAR LAZY LOADING
+                // .Verifica se há turmas associadas - USA O DAO PARA EVITAR LAZY LOADING
                 if (!disciplinaDAO.podeExcluir(disciplina)) {
                     AlertaUtil.mostrarErro("Não é possível excluir",
                             "Esta disciplina está associada a turmas.\n\n" +

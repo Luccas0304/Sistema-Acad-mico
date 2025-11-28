@@ -179,7 +179,7 @@ public class TurmaDAO implements GenericDAO<Turma> {
             List<Turma> resultado = query.getResultList();
             System.out.println("✅ Turmas carregadas: " + resultado.size());
 
-            // Debug detalhado
+            // Debug detalhado.
             for (Turma turma : resultado) {
                 System.out.println("   📋 Turma: " + turma.getSemestre() +
                         " | Disciplina: " + (turma.getDisciplina() != null ? turma.getDisciplina().getNome() : "null") +

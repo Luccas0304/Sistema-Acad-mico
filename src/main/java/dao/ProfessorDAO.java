@@ -182,7 +182,7 @@ public class ProfessorDAO implements GenericDAO<Professor> {
                     .setParameter("professor", professor)
                     .getSingleResult();
 
-            // Verifica turmas
+            // Verifica turmas.
             Long countTurmas = em.createQuery(
                             "SELECT COUNT(t) FROM Turma t WHERE t.professor.id = :professorId", Long.class)
                     .setParameter("professorId", professor.getId())

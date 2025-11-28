@@ -184,7 +184,7 @@ public class DisciplinaDAO implements GenericDAO<Disciplina> {
     }
 
     /**
-     * Verifica se a disciplina pode ser excluída (não tem turmas associadas)
+     * .Verifica se a disciplina pode ser excluída (não tem turmas associadas)
      */
     public boolean podeExcluir(Disciplina disciplina) {
         EntityManager em = JPAUtil.getEntityManagerFactory().createEntityManager();

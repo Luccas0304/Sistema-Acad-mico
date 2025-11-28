@@ -81,7 +81,7 @@ public class MainController {
             professorDAO.create(prof1);
             professorDAO.create(prof2);
 
-            System.out.println("Dados de teste criados com sucesso!");
+            .System.out.println("Dados de teste criados com sucesso!");
         }
     } catch (Exception e) {
         System.err.println("Erro ao criar dados de teste: " + e.getMessage());

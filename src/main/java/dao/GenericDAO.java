@@ -9,3 +9,4 @@ public interface GenericDAO<T> {
     T findById(Long id);
     List<T> findAll();
 }
+//.

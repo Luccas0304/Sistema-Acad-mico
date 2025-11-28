@@ -25,7 +25,7 @@ public class MainApp extends Application {
             primaryStage.setMinHeight(600);
             primaryStage.show();
 
-            // Fecha a conexão com o banco quando a aplicação é fechada
+            // Fecha a conexão com o banco quando a aplicação é fechada.
             primaryStage.setOnCloseRequest(e -> {
                 JPAUtil.close();
             });

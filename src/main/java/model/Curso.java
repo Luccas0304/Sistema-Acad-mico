@@ -22,7 +22,7 @@ public class Curso {
     @Column(name = "carga_horaria", nullable = false)
     private Integer cargaHoraria;
 
-    // REMOVIDO CascadeType.ALL - a exclusão em cascata deve ser feita manualmente no DAO
+    // REMOVIDO CascadeType.ALL - a exclusão em cascata deve ser feita manualmente no DAO.
     @OneToMany(mappedBy = "curso", fetch = FetchType.LAZY)
     private List<Disciplina> disciplinas = new ArrayList<>();
 

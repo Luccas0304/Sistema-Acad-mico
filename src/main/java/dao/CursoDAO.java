@@ -184,7 +184,7 @@ public class CursoDAO implements GenericDAO<Curso> {
     }
 
     /**
-     * Conta disciplinas por curso - evita lazy loading
+     * .Conta disciplinas por curso - evita lazy loading
      */
     public int countDisciplinasPorCurso(Long cursoId) {
         EntityManager em = JPAUtil.getEntityManagerFactory().createEntityManager();

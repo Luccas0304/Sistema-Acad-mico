@@ -60,7 +60,7 @@ public class Disciplina {
         return nomes.toString();
     }
 
-    // Métodos auxiliares para gerenciar professores
+    // Métodos auxiliares para gerenciar professores.
     public void adicionarProfessor(Professor professor) {
         if (professores == null) {
             professores = new ArrayList<>();

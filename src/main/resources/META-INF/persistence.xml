@@ -40,7 +40,7 @@
             <property name="hibernate.connection.pool_size" value="5"/>
             <property name="hibernate.connection.autocommit" value="false"/>
 
-            <!-- Configurações de Cache -->
+            <!-- Configurações de Cache .-->
             <property name="hibernate.cache.use_second_level_cache" value="false"/>
             <property name="hibernate.cache.use_query_cache" value="false"/>
         </properties>

@@ -789,7 +789,7 @@ public class TurmaController implements Initializable {
         }
     }
 
-    // Método auxiliar para debug
+    // Método auxiliar para debug.
     public void imprimirEstadoAtual() {
         System.out.println("\n=== ESTADO ATUAL DO TURMA CONTROLLER ===");
         System.out.println("Turmas na ObservableList: " + turmas.size());
